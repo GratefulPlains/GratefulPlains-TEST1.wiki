@@ -1,4 +1,4 @@
-#Bullhorn Connector for Business Central
+# Bullhorn Connector for Business Central
 GraVoc's Bullhorn Connector for Microsoft Business Central is the ultimate back office integration solution for your Bullhorn One Pay/Bill environment.
 
 Following is the complete guide to the page and field descriptions for GraVoc's BH Connector.
